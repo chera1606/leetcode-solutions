@@ -33,6 +33,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/chera1606/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/chera1606/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/chera1606/leetcode-solutions/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/chera1606/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/chera1606/leetcode-solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/chera1606/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## String
@@ -107,6 +108,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/chera1606/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/chera1606/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1200-minimum-absolute-difference](https://github.com/chera1606/leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/chera1606/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/chera1606/leetcode-solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/chera1606/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Prefix Sum
@@ -129,6 +131,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/chera1606/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/chera1606/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/chera1606/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Counting
 |  |
 | ------- |
